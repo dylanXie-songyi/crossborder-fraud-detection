@@ -1,6 +1,8 @@
 # Case — Cross-Border Fraud Detection  
 交易反欺诈识别（Fraud Detection Model + Anomaly）
 
+## 数据源：Kaggle
+https://www.kaggle.com/datasets/dylanxie1/cross-border-transaction-fraud-detection-dataset
 ## 结构
 crossborder-fraud-detection-a2/
 ├── README.md  
